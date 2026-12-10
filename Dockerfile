@@ -13,8 +13,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy the rest of the application code
 COPY . .
 
-# Expose port 80
-EXPOSE 80
+# Expose the default Streamlit port
+EXPOSE 8501
 
 # Run the Streamlit application
-CMD ["python", "-m", "streamlit", "run", "main.py", "--server.port=80", "--server.address=0.0.0.0"]
+CMD ["python", "-m", "streamlit", "run", "main.py", "--server.port=8501", "--server.address=0.0.0.0"]
